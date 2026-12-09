@@ -34,7 +34,7 @@ Publish the website in the LocalHost.
 <!doctype html>
 
 <title>CAMU Schedule | Class Timetable</title>
-\\\
+
 <main class="container py-4 py-md-5">
   <header class="mb-4">
     <p class="text-primary fw-semibold text-uppercase mb-2">Daily overview</p>
@@ -94,7 +94,7 @@ Publish the website in the LocalHost.
 <footer class="container py-3 text-center text-secondary small">
   Prepared by Codex
 </footer>
-///
+
 ## OUTPUT:
 <img width="1917" height="737" alt="733629981-7b6ab8bb-6508-4568-9a79-532310cc99d8" src="https://github.com/user-attachments/assets/75ea666c-ba81-4671-9936-cc75158c4fcb" />
 
