@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date:09-12-2026
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -31,6 +31,7 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
+```
 <!doctype html>
 
 <title>CAMU Schedule | Class Timetable</title>
@@ -94,6 +95,7 @@ Publish the website in the LocalHost.
 <footer class="container py-3 text-center text-secondary small">
   Prepared by Codex
 </footer>
+```
 
 ## OUTPUT:
 <img width="1917" height="737" alt="733629981-7b6ab8bb-6508-4568-9a79-532310cc99d8" src="https://github.com/user-attachments/assets/75ea666c-ba81-4671-9936-cc75158c4fcb" />
